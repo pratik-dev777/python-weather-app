@@ -1,0 +1,15 @@
+{
+    "weather_api": {
+        "base_url": "http://api.weatherapi.com/v1/current.json",
+        "timeout": 10
+    },
+    "tts": {
+        "rate": 150,
+        "volume": 1.0,
+        "engine": "default"
+    },
+    "temperature": {
+        "unit": "celsius",
+        "precision": 1
+    }
+}
